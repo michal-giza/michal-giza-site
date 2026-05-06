@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Michal Giza — solo Flutter studio, agent tooling, AR/Vision apps</title>
+  <meta name="description" content="One-person Flutter studio shipping AR/Vision apps and agent tooling. Open-source MCP for autonomous Flutter dev, RAG-to-agents course, and 14+ side projects." />
+  <meta name="theme-color" content="#f97316" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f97316'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='ui-sans-serif, sans-serif' font-size='18' fill='white' font-weight='700'%3EMG%3C/text%3E%3C/svg%3E" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Michal Giza — solo Flutter studio, agent tooling, AR/Vision apps" />
+  <meta property="og:description" content="One-person Flutter studio. 14+ projects across Flutter, RAG, agent tooling, and AR/Vision." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://github.com/michal-giza.png" />
+
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+<header class="hero">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="/">
+      <span class="logo" aria-hidden="true">MG</span>
+      <span class="brand-text">Michal Giza</span>
+    </a>
+    <div class="nav-links">
+      <a href="#live">Live</a>
+      <a href="#in-progress">In progress</a>
+      <a href="#writing">Writing</a>
+      <a href="https://github.com/michal-giza" rel="me noopener">GitHub</a>
+    </div>
+  </nav>
+
+  <div class="hero-inner">
+    <p class="eyebrow">One-person Flutter studio · 2026</p>
+    <h1>I ship Flutter apps and the agent tooling that builds them.</h1>
+    <p class="lede">
+      Six apps in active development — four are camera, AR, and Vision-heavy.
+      To keep the throughput sane I built an MCP that drives Flutter test rigs
+      autonomously and a RAG course that backs it. Both open source. The apps
+      ship next.
+    </p>
+    <div class="hero-cta">
+      <a class="btn primary" href="#live">See what's live</a>
+      <a class="btn ghost" href="#writing">Read the articles</a>
+    </div>
+    <p class="hero-meta">
+      <span class="dot live"></span> 3 live ·
+      <span class="dot dev"></span> 11 in development ·
+      <span class="dot test"></span> testing in progress
+    </p>
+  </div>
+</header>
+
+<!-- ────────────────────────────────────────────────────────── -->
+
+<section id="live" class="section">
+  <div class="section-head">
+    <h2>Live now</h2>
+    <p class="section-sub">Things you can run, read, or read about today.</p>
+  </div>
+
+  <div class="cards">
+    <article class="card live">
+      <div class="card-tag">Cycling news · Flutter Web + Rust</div>
+      <h3>Bike News Room</h3>
+      <p>Cycling news aggregator across Poland, Spain, and World feeds.
+        Daily digest, race ticker, bookmarks. Flutter Web on Cloudflare
+        Pages, Rust + SQLite backend on Hugging Face Spaces. ~$0–1/month.</p>
+      <div class="card-cta">
+        <a class="btn small primary" href="https://bike-news-room.pages.dev/" target="_blank" rel="noopener">Visit site →</a>
+      </div>
+    </article>
+
+    <article class="card live">
+      <div class="card-tag">MCP · Open source · 98 tools</div>
+      <h3>flutter-dev-agents</h3>
+      <p>An MCP server that drives Flutter dev workflows on real
+        devices. Patrol-first testing, hot-reload loops, multi-project
+        VS Code orchestration, hybrid retrieval, Voyager-style skill
+        library. Tier A→I shipped; bench passes 10/10.</p>
+      <div class="card-cta">
+        <a class="btn small primary" href="https://github.com/michal-giza/flutter-dev-agents" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+    </article>
+
+    <article class="card live">
+      <div class="card-tag">RAG course · 4 modules</div>
+      <h3>rag-to-agents</h3>
+      <p>Build an AI code assistant from scratch. 17 runnable scripts
+        across four modules — vector basics, production hybrid search,
+        knowledge graphs, multi-agent capstone with LangGraph + local
+        MLX 4B. Companion course to flutter-dev-agents.</p>
+      <div class="card-cta">
+        <a class="btn small primary" href="https://github.com/michal-giza/rag-to-agents" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ────────────────────────────────────────────────────────── -->
+
+<section id="in-progress" class="section alt">
+  <div class="section-head">
+    <h2>In progress</h2>
+    <p class="section-sub">
+      11 Flutter apps, mostly camera/AR/Vision-heavy. Built with the
+      tooling above so a one-person studio can keep pace.
+    </p>
+  </div>
+
+  <div class="grid">
+    <article class="grid-card">
+      <div class="grid-tag dev">In development</div>
+      <h4>Vision Exercise Assistant</h4>
+      <p>Camera-driven exercise coach using on-device pose detection.</p>
+      <div class="badges"><span class="badge">Flutter</span><span class="badge ar">AR/Vision</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag dev">In development</div>
+      <h4>My Telescope</h4>
+      <p>Pro camera app for long-exposure astronomy and telescope integration.</p>
+      <div class="badges"><span class="badge">Flutter</span><span class="badge ar">Camera</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag dev">In development</div>
+      <h4>Satellite Tracker</h4>
+      <p>Visibility predictions, calibration reports, long-exposure settings for satellite + celestial observation.</p>
+      <div class="badges"><span class="badge">Flutter</span><span class="badge ar">Vision</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag dev">In development</div>
+      <h4>checkaiapp</h4>
+      <p>Practical AI-assisted tooling — exact scope kept private until soft launch.</p>
+      <div class="badges"><span class="badge">Flutter</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag test">Testing</div>
+      <h4>My Business</h4>
+      <p>Firebase + Firestore business app: auth, analytics, maps, location services.</p>
+      <div class="badges"><span class="badge">Flutter</span><span class="badge">Firebase</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag dev">In development</div>
+      <h4>SoobearApp</h4>
+      <p>Consumer Flutter app with shared Clean Architecture base.</p>
+      <div class="badges"><span class="badge">Flutter</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag dev">In development</div>
+      <h4>flutter_chat_lean_code</h4>
+      <p>Reference Flutter chat client with Patrol tests, BLoC, GoRouter — the template I clone for new apps.</p>
+      <div class="badges"><span class="badge">Flutter</span><span class="badge">template</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag dev">In development</div>
+      <h4>Subtitles Generator</h4>
+      <p>Local AI transcript-to-SRT pipeline using Qwen on MLX.</p>
+      <div class="badges"><span class="badge">Python</span><span class="badge ar">AI/ASR</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag teach">Teaching</div>
+      <h4>Giganci Programowania</h4>
+      <p>Materials I taught from — API mocks, collections theory, beginner-friendly Python.</p>
+      <div class="badges"><span class="badge">Python</span><span class="badge">teaching</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag dev">In development</div>
+      <h4>OpenClaw Infos</h4>
+      <p>Cross-cutting workspace: Claude Skills, factory rules, Qwen tuning notes for the dev loop above.</p>
+      <div class="badges"><span class="badge">Docs</span><span class="badge">tooling</span></div>
+    </article>
+
+    <article class="grid-card">
+      <div class="grid-tag dev">In development</div>
+      <h4>mcp_phone_controll <span class="archived">(merged)</span></h4>
+      <p>Original phone-control MCP — now lives inside flutter-dev-agents
+        as <code>packages/phone-controll/</code>. Kept here for blame history.</p>
+      <div class="badges"><span class="badge">MCP</span></div>
+    </article>
+  </div>
+</section>
+
+<!-- ────────────────────────────────────────────────────────── -->
+
+<section id="writing" class="section">
+  <div class="section-head">
+    <h2>Writing</h2>
+    <p class="section-sub">
+      Articles on the agent tooling and the engineering choices behind
+      it. Grounded in arxiv literature, not vibes.
+    </p>
+  </div>
+
+  <ul class="article-list">
+    <li>
+      <span class="article-status published">Drafted</span>
+      <h4><a href="https://github.com/michal-giza/flutter-dev-agents/blob/main/docs/article/building-flutter-dev-agents.md">Building flutter-dev-agents</a></h4>
+      <p>Why a one-person Flutter studio built its own MCP. 92 tools, 4-tier test
+        suite, the multi-project loop. ~4,600 words.</p>
+    </li>
+    <li>
+      <span class="article-status published">Drafted</span>
+      <h4><a href="https://github.com/michal-giza/flutter-dev-agents/blob/main/docs/article/02-rag-bridge.md">8KB SKILL is overkill — a RAG bridge</a></h4>
+      <p>How retrieval shrinks a 30KB skill file to 600 tokens for 4B-class
+        local models. Cites Lewis 2020, Liu 2023, Karpukhin 2020. ~2,300 words.</p>
+    </li>
+    <li>
+      <span class="article-status outline">Outlined</span>
+      <h4><a href="https://github.com/michal-giza/flutter-dev-agents/blob/main/docs/article-outlines/03-reflection-retry-crag.md">Reflection, retry, and corrective RAG</a></h4>
+      <p>What ReAct alone can't do. Reflexion-style retries + CRAG self-grading
+        in a 100-tool MCP. Targeting ~3,000 words.</p>
+    </li>
+    <li>
+      <span class="article-status outline">Outlined</span>
+      <h4><a href="https://github.com/michal-giza/flutter-dev-agents/blob/main/docs/article-outlines/04-voyager-skill-library.md">The Voyager skill library — agents that compound</a></h4>
+      <p>Promote successful tool sequences as named skills, replay across
+        sessions. Targeting ~2,500 words.</p>
+    </li>
+    <li>
+      <span class="article-status outline">Outlined</span>
+      <h4><a href="https://github.com/michal-giza/flutter-dev-agents/blob/main/docs/article-outlines/05-benchmarking-your-stack.md">Benchmarking your own agent stack</a></h4>
+      <p>10 tasks, 4 models, one honest table. How to measure whether each
+        addition actually helps. Targeting ~3,000 words.</p>
+    </li>
+  </ul>
+</section>
+
+<!-- ────────────────────────────────────────────────────────── -->
+
+<section id="work-with" class="section alt narrow">
+  <div class="section-head">
+    <h2>Work with me</h2>
+  </div>
+  <div class="services">
+    <div class="service">
+      <h4>Course (coming soon)</h4>
+      <p>Build your own one-person Flutter dev factory. 8 weekends, ships with
+        a working agent.</p>
+      <a class="btn small ghost" href="mailto:msquaregiza@gmail.com?subject=Flutter%20factory%20course%20waitlist">Join the waitlist</a>
+    </div>
+    <div class="service">
+      <h4>Consulting</h4>
+      <p>I'll set up your factory laptop — index your monorepo, wire your
+        devices, customise the SKILL, train your engineers for a day.</p>
+      <a class="btn small ghost" href="mailto:msquaregiza@gmail.com?subject=Consulting%20enquiry">Get in touch</a>
+    </div>
+    <div class="service">
+      <h4>Open source</h4>
+      <p>Both projects above are MIT/Apache. PRs and issues welcome — start
+        with the walkthrough doc.</p>
+      <a class="btn small ghost" href="https://github.com/michal-giza/flutter-dev-agents/blob/main/docs/walkthrough-vscode-test.md">Read the walkthrough</a>
+    </div>
+  </div>
+</section>
+
+<!-- ────────────────────────────────────────────────────────── -->
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Michal Giza · Built statically and deployed on Cloudflare Pages.</p>
+    <div class="footer-links">
+      <a href="https://github.com/michal-giza" rel="me noopener">GitHub</a>
+      <a href="mailto:msquaregiza@gmail.com">Email</a>
+      <a href="https://github.com/michal-giza/flutter-dev-agents/blob/main/docs/master-plan.md">Roadmap</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
